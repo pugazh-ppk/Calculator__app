@@ -1,12 +1,24 @@
-# 🧮 Modern Calculator App
+# 🧮 Calculator App
 
-A modern, responsive, and user-friendly Calculator Application designed with a clean interface and smooth user experience.
+<p align="center">
 
-## 🚀 About the Project
+**A Modern & Responsive Calculator Built with HTML, CSS and JavaScript**
 
-This Calculator App is a web-based application built to perform basic mathematical calculations with an intuitive and modern user interface.
+A simple, interactive calculator featuring a modern dark interface, smooth button effects and keyboard support.
 
-It is designed to provide a simple, fast, and responsive calculation experience across different devices.
+🌐 **[Live Demo](https://pugazh-ppk.github.io/Calculator__app/)**
+
+📂 **[GitHub Repository](https://github.com/pugazh-ppk/Calculator__app)**
+
+</p>
+
+---
+
+## 📸 Project Preview
+
+![Uploading image.png…]()
+
+---
 
 ## ✨ Features
 
@@ -15,65 +27,128 @@ It is designed to provide a simple, fast, and responsive calculation experience 
 - ✖️ Multiplication
 - ➗ Division
 - 🔢 Decimal number support
-- 🧹 Clear (AC) functionality
-- ⌫ Delete last digit functionality
-- ⚡ Instant calculation results
-- 📱 Responsive design
-- 🎨 Modern user interface
+- 🧹 All Clear (AC) functionality
+- ⌫ Delete last digit
+- ⌨️ Keyboard input support
+- ⚠️ Division-by-zero error handling
+- 📱 Responsive design for smaller screens
+- 🎨 Modern dark theme with gradient background
+- ⚡ Smooth button interactions
+
+---
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive layout |
+| JavaScript | Calculator logic and interactivity |
+
+---
 
 ## 📂 Project Structure
 
 ```text
-Calculator-App/
+Calculator__app/
 │
 ├── index.html
-├── style.css
-├── script.js
-└── README.md
+├── README.md
+└── screenshots/
+    └── calculator-preview.png
 ```
 
-## 💻 Getting Started
+The complete application is developed in a single HTML file containing HTML, CSS and JavaScript.
 
-### 1. Clone the Repository
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Modern web browser
+- Visual Studio Code (optional)
+
+### Installation
+
+**1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/pugazh-ppk/Calculator__app.git
 ```
 
-### 2. Open the Project
+**2. Navigate to the project folder**
 
-Navigate to the project folder.
+```bash
+cd Calculator__app
+```
 
-### 3. Run the Application
+**3. Run the application**
 
-Open `index.html` in your browser.
+Open `index.html` in your web browser.
+
+No additional libraries or installations are required.
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Key | Function |
+|---|---|
+| 0–9 | Enter numbers |
+| . | Decimal point |
+| + | Addition |
+| - | Subtraction |
+| * | Multiplication |
+| / | Division |
+| Enter or = | Calculate result |
+| Backspace | Delete last digit |
+| Escape | Clear calculator |
+
+---
+
+## ⚙️ JavaScript Concepts Used
+
+- DOM Manipulation
+- Event Listeners
+- Event Delegation
+- JavaScript Functions
+- Conditional Statements
+- Variables and Operators
+- Keyboard Event Handling
+- Number Conversion
+- Error Handling
+
+---
 
 ## 🎯 Project Objective
 
-The main objective of this project is to strengthen frontend development skills by building an interactive web application using HTML, CSS, and JavaScript.
+The main objective of this project is to gain practical experience in frontend web development by building an interactive calculator with responsive design and JavaScript functionality.
 
-## 🌐 Live Demo
+---
 
-Add your deployed website link here.
+## 🔮 Future Enhancements
+
+- Scientific calculator functions
+- Calculation history
+- Light and dark themes
+- Memory functions
+- Advanced mathematical operations
+
+---
 
 ## 👨‍💻 Developer
 
 **PUGAZHENTHI R**
 
-Electronics and Communication Engineering Student
-
+Electronics and Communication Engineering Student  
 Aspiring Software Developer
 
-## 📄 License
-
-This project is created for educational and learning purposes.
+- **GitHub:** [@pugazh-ppk](https://github.com/pugazh-ppk)
+- **Live Project:** [Calculator App](https://pugazh-ppk.github.io/Calculator__app/)
 
 ---
 
-⭐ If you like this project, consider giving it a star!
+⭐ If you like this project, consider giving the repository a star!
+
+**Made with ❤️ by PUGAZHENTHI R**
