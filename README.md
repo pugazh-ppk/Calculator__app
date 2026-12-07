@@ -16,7 +16,8 @@ A simple, interactive calculator featuring a modern dark interface, smooth butto
 
 ## 📸 Project Preview
 
-![Uploading image.png…]()
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/91055b6d-b08c-4b5f-9f35-a12c665a8056" />
+
 
 ---
 
